@@ -157,3 +157,19 @@ text that describes useful visual information rather than repeating the title.
 Provide accurate captions for spoken video and a transcript when practical.
 When the site has a confirmed public domain, add it to the page metadata and
 set up Google Search Console to monitor indexing and search queries.
+
+## Keeping search files up to date
+
+After you add, remove or rename anything in `videos.js`, `game-notes.js` or
+`articles.js`, run this once from this folder (or ask Claude to):
+
+```
+python3 update-seo.py
+```
+
+It rewrites `sitemap.xml` and the hidden plain-HTML link list in `index.html`
+(the part between the `SEO-FALLBACK` comments) so search engines see your new
+work. Visitors never see that list.
+
+For each new video, also add a `date: "YYYY-MM-DD"` line (the YouTube upload
+date). That lets Google show the video in video results.

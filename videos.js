@@ -30,6 +30,8 @@
   FIELD GUIDE
   -----------
   id       - The YouTube video ID (see step 2 above). Required.
+  date     - The YouTube upload date as YYYY-MM-DD (shown under the video on
+             YouTube). Optional, but it lets Google show the video in results.
   category - Which tab the video shows up under. Must be exactly one of:
                "highlights"  -> Highlights tab
                "interviews"  -> Interviews tab
@@ -47,6 +49,7 @@
 const VIDEOS = [
   {
     id: "zTkGHf8Vun4",
+    date: "2026-07-16",
     category: "highlights",
     tag: "Baseball Highlights",
     title: "6/26/26 MHC Marlins Highlights",
@@ -54,6 +57,7 @@ const VIDEOS = [
   },
   {
     id: "JwC6gVZORwo",
+    date: "2026-09-14",
     category: "highlights",
     tag: "Hockey Highlights",
     title: "3/21/26 Roanoke RYD Highlights",
@@ -61,6 +65,7 @@ const VIDEOS = [
   },
   {
     id: "QtQvL3OFeZE",
+    date: "2026-08-25",
     category: "highlights",
     tag: "Baseball Highlights",
     title: "7/3/26 MHC Marlins Highlights",
@@ -68,6 +73,7 @@ const VIDEOS = [
   },
   {
     id: "fXXy5LLoGc0",
+    date: "2026-09-14",
     category: "highlights",
     tag: "Hockey Highlights",
     title: "3/20/26 Roanoke RYD Highlights",
@@ -75,6 +81,7 @@ const VIDEOS = [
   },
   {
     id: "ssFvslmL74w",
+    date: "2024-05-03",
     category: "interviews",
     tag: "Feature Interview",
     title: "Ethan Aguigui Feature",
@@ -82,6 +89,7 @@ const VIDEOS = [
   },
   {
     id: "-IIT8ANAwW4",
+    date: "2026-08-25",
     category: "highlights",
     tag: "Baseball Highlights",
     title: "7/5/26 MHC Marlins Highlights",
@@ -89,6 +97,7 @@ const VIDEOS = [
   },
   {
     id: "dNCXAQED-hM",
+    date: "2026-08-25",
     category: "highlights",
     tag: "Baseball Highlights",
     title: "7/26/26 MHC Marlins Highlights",
@@ -96,6 +105,7 @@ const VIDEOS = [
   },
   {
     id: "ADGwa7thsK8",
+    date: "2026-08-25",
     category: "highlights",
     tag: "Baseball Highlights",
     title: "7/17/26 MHC Marlins Highlights",
@@ -103,6 +113,7 @@ const VIDEOS = [
   },
   {
     id: "SNijJmRRVE4",
+    date: "2026-08-25",
     category: "highlights",
     tag: "Baseball Highlights",
     title: "7/20/26 MHC Marlins Highlights",
@@ -110,6 +121,7 @@ const VIDEOS = [
   },
   {
     id: "AHRENrVqfiM",
+    date: "2026-08-25",
     category: "highlights",
     tag: "Baseball Highlights",
     title: "7/16/26 MHC Marlins Highlights",
@@ -117,6 +129,7 @@ const VIDEOS = [
   },
   {
     id: "dtUeszQp7MM",
+    date: "2026-08-25",
     category: "highlights",
     tag: "Baseball Highlights",
     title: "7/24/26 MHC Marlins Highlights",
