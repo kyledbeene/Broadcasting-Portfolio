@@ -352,6 +352,14 @@
     font-family:'Anton', sans-serif; font-size:clamp(30px,4.5vw,56px); text-transform:none; font-weight:400;
     line-height:1.05; max-width:900px;
   }
+  .contact-grid{display:grid; grid-template-columns:minmax(0,0.85fr) minmax(0,1.15fr); gap:72px; align-items:center;}
+  .contact-photo{aspect-ratio:3/4; width:100%; max-width:600px;}
+  .contact-photo img{object-position:center 30%;}
+  .contact-body .contact-details{margin-top:36px;}
+  @media (max-width:820px){
+    .contact-grid{grid-template-columns:1fr; gap:32px;}
+    .contact-photo{max-width:none;}
+  }
   .contact-details{display:flex; gap:56px; margin-top:40px; flex-wrap:wrap;}
   .contact-details span{display:block; font-size:11px; color:var(--ink-dim); letter-spacing:0.08em; text-transform:uppercase; margin-bottom:6px;}
   .contact-details a{font-family:'Anton', sans-serif; font-weight:400; color:var(--ink); text-decoration:none; font-size:22px; letter-spacing:0.02em; transition:color 0.2s;}
@@ -527,21 +535,25 @@
     <span class="sec-code mono">03</span>
     <h2 class="sec-title" id="contact-title">Contact</h2>
   </div>
-  <div class="hero-photo" style="aspect-ratio:16/9; margin-bottom:40px;">
-    <img src="images/kyle-beene-outdoor-rink-suit.jpg" width="1500" height="2000" loading="lazy" decoding="async" alt="Kyle Beene in a suit rinkside at an outdoor hockey game" style="object-position:center 60%;">
-    <span class="hero-photo-tag mono">RINKSIDE</span>
-  </div>
-  <h2 class="big-cta">Got a broadcast<br>that needs a voice?</h2>
-  <div class="contact-details">
-    <div><span>Email</span><a href="mailto:kyledbeene@gmail.com">kyledbeene@gmail.com</a></div>
-    <div><span>Phone</span><a href="tel:+15712453329">571-245-3329</a></div>
-  </div>
-  <div class="contact-links">
-    <a href="mailto:kyledbeene@gmail.com">Email</a>
-    <a href="https://linkedin.com/in/kyle-beene" target="_blank" rel="noopener">LinkedIn</a>
-    <a href="https://instagram.com/beenebroadcasting" target="_blank" rel="noopener">Instagram</a>
-    <a href="https://x.com/kyledbeene" target="_blank" rel="noopener">X / Twitter</a>
-    <a href="Kyle%20Beene%20Resume.pdf" download="Kyle Beene Resume.pdf">Resume</a>
+  <div class="contact-grid">
+    <div class="hero-photo contact-photo">
+    <img src="images/kyle-beene-outdoor-rink-suit.jpg" width="1500" height="2000" loading="lazy" decoding="async" alt="Kyle Beene in a suit rinkside at an outdoor hockey game">
+      <span class="hero-photo-tag mono">RINKSIDE</span>
+    </div>
+    <div class="contact-body">
+    <h2 class="big-cta">Got a broadcast<br>that needs a voice?</h2>
+    <div class="contact-details">
+      <div><span>Email</span><a href="mailto:kyledbeene@gmail.com">kyledbeene@gmail.com</a></div>
+      <div><span>Phone</span><a href="tel:+15712453329">571-245-3329</a></div>
+    </div>
+    <div class="contact-links">
+      <a href="mailto:kyledbeene@gmail.com">Email</a>
+      <a href="https://linkedin.com/in/kyle-beene" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://instagram.com/beenebroadcasting" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://x.com/kyledbeene" target="_blank" rel="noopener">X / Twitter</a>
+      <a href="Kyle%20Beene%20Resume.pdf" download="Kyle Beene Resume.pdf">Resume</a>
+    </div>
+    </div>
   </div>
 </section>
 </main>
